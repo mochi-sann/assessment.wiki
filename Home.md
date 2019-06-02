@@ -4,3 +4,6 @@
 
 ### 制約事項
 chrome,sfari,firefoxで動作を確認しています
+
+### 診断結果
+[こちら](Results)
